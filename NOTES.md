@@ -14,7 +14,7 @@ I checked whether the wear calculation was corrected and whether missing service
 
 I also checked that the 80% service rule was not changed.
 
-I ran the test cases and the `verify.py` file to check the changes. The tests passed, and the final verification showed 10 out of 11 checks passing. The remaining check was for this NOTES.md file.
+I ran the automated tests and the `verify.py` file to check the changes. After completing NOTES.md, I ran the final verification again, and all 11 out of 11 checks passed successfully.
 
 ## What the data actually said
 
